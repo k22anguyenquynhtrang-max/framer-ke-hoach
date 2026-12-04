@@ -1,5 +1,5 @@
 {
- "cap_nhat": "2026-12-04T19:07",
+ "cap_nhat": "2026-12-04T19:22",
  "mon": [
   {
    "id": "studio",
@@ -730,11 +730,11 @@
    "byline": "Monthly/yearly pricing plans",
    "gia": 12,
    "nhom": "sap-dang",
-   "ngay_nop": null,
+   "ngay_nop": "2026-12-15",
    "cho": "",
    "xem": "https://excellent-audience-400586.framer.app",
    "video": "",
-   "polar": "",
+   "polar": "https://buy.polar.sh/polar_cl_WfzXwzRsDW1ZGypTAgYGer3QrXvPrCDaszslo1jMjaS",
    "ghi": ""
   },
   {
@@ -852,7 +852,7 @@
   {
    "id": "quote-estimator-cmp",
    "ten": "Quote Slip",
-   "ten_goc": "Quote Estimator",
+   "ten_goc": "Quote Slip",
    "loai": "Component",
    "nganh": "Form",
    "byline": "Price quote calculator form",
