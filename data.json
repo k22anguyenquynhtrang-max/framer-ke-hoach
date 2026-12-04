@@ -1,5 +1,5 @@
 {
- "cap_nhat": "2026-12-04T17:33",
+ "cap_nhat": "2026-12-04T17:47",
  "mon": [
   {
    "id": "studio",
@@ -408,14 +408,14 @@
    "loai": "Component",
    "nganh": "Interactive",
    "byline": "Drag-and-drop photo board",
-   "gia": 12,
-   "nhom": "cho-duyet",
-   "ngay_nop": "2026-12-14",
+   "gia": 0,
+   "nhom": "sap-dang",
+   "ngay_nop": null,
    "cho": "",
    "xem": "https://easier-rules-433203.framer.app",
    "video": "",
    "polar": "",
-   "ghi": "Bản bán dựng 26-27/11, chấm độc lập 78 → 91, chờ Trang duyệt"
+   "ghi": ""
   },
   {
    "id": "ridgeline-treks-tpl",
@@ -537,13 +537,13 @@
    "nganh": "Effect",
    "byline": "Split-flap clock to any date",
    "gia": 0,
-   "nhom": "cho-duyet",
-   "ngay_nop": "2026-12-11",
+   "nhom": "sap-dang",
+   "ngay_nop": null,
    "cho": "",
    "xem": "https://gentle-tool-530618.framer.app",
    "video": "",
    "polar": "",
-   "ghi": "24/11 xong, cham 79-90."
+   "ghi": ""
   },
   {
    "id": "marquee-events-tpl",
@@ -569,13 +569,13 @@
    "nganh": "Section",
    "byline": "Conference schedule with day tabs",
    "gia": 12,
-   "nhom": "cho-duyet",
-   "ngay_nop": "2026-12-12",
+   "nhom": "sap-dang",
+   "ngay_nop": null,
    "cho": "",
    "xem": "https://yummy-signposts-882921.framer.app",
    "video": "",
    "polar": "https://buy.polar.sh/polar_cl_YvZEzHdmka1NUaIomXRoXzWgIJ4kSEYFgCRNs0Dur42",
-   "ghi": "24/11 xong, cham 77-91."
+   "ghi": ""
   },
   {
    "id": "rent-the-studio-tpl",
@@ -632,14 +632,14 @@
    "loai": "Component",
    "nganh": "Pricing",
    "byline": "Side-by-side plan comparison table",
-   "gia": 12,
-   "nhom": "cho-duyet",
-   "ngay_nop": "2026-12-13",
+   "gia": 0,
+   "nhom": "sap-dang",
+   "ngay_nop": null,
    "cho": "",
    "xem": "https://tranquil-resources-010441.framer.app",
    "video": "",
    "polar": "",
-   "ghi": "24/11 xong, cham 79-90."
+   "ghi": ""
   },
   {
    "id": "pocketly-tpl",
@@ -729,13 +729,13 @@
    "nganh": "Pricing",
    "byline": "Monthly/yearly pricing plans",
    "gia": 12,
-   "nhom": "cho-duyet",
-   "ngay_nop": "2026-12-15",
+   "nhom": "sap-dang",
+   "ngay_nop": null,
    "cho": "",
    "xem": "https://excellent-audience-400586.framer.app",
    "video": "",
    "polar": "",
-   "ghi": "24/11 xong, cham 78-89-91."
+   "ghi": ""
   },
   {
    "id": "shipyard-tpl",
