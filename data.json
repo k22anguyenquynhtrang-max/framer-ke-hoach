@@ -1,5 +1,5 @@
 {
- "cap_nhat": "2026-12-04T19:22",
+ "cap_nhat": "2026-12-04T19:28",
  "mon": [
   {
    "id": "studio",
@@ -538,7 +538,7 @@
    "byline": "Split-flap clock to any date",
    "gia": 0,
    "nhom": "sap-dang",
-   "ngay_nop": null,
+   "ngay_nop": "2026-12-16",
    "cho": "",
    "xem": "https://gentle-tool-530618.framer.app",
    "video": "",
@@ -570,7 +570,7 @@
    "byline": "Conference schedule with day tabs",
    "gia": 12,
    "nhom": "sap-dang",
-   "ngay_nop": null,
+   "ngay_nop": "2026-12-13",
    "cho": "",
    "xem": "https://yummy-signposts-882921.framer.app",
    "video": "",
