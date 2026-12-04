@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Kế hoạch Framer</title>
+<link rel="icon" href="data:,">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Be+Vietnam+Pro:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --nen:#F5F4EF; --the:#FFFFFF; --vach:#E4E2DA; --chu:#17202E; --nhat:#5E6673; --mo:#8A909A;
+  --chinh:#1F3A5F; --chinh-nhat:#E8EDF4; --xong:#2E7D4F; --xong-nhat:#E6F2EA; --luu-y:#9A3B2E; --luu-y-nhat:#F6E7E3;
+  --bo:12px;
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --nen:#12161C; --the:#1A2029; --vach:#2A313C; --chu:#E9ECF1; --nhat:#A5ADB9; --mo:#7C8592;
+    --chinh:#9DB8DD; --chinh-nhat:#22304A; --xong:#6CC291; --xong-nhat:#1C3226; --luu-y:#E59A8C; --luu-y-nhat:#3A2522;
+  }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:16px}
+body{margin:0;background:var(--nen);color:var(--chu);font:15px/1.55 "Be Vietnam Pro",system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+h1,h2{font-family:"Bricolage Grotesque",sans-serif;margin:0;letter-spacing:-.01em;text-wrap:pretty}
+.khung{display:grid;grid-template-columns:280px minmax(0,1fr);min-height:100vh}
+
+.trai{position:sticky;top:0;height:100vh;overflow:auto;padding:28px 22px;border-right:1px solid var(--vach);display:flex;flex-direction:column;gap:22px}
+.trai h1{font-size:28px;font-weight:700}
+.cap-nhat{color:var(--mo);font-size:13px;margin-top:2px}
+.tong{background:var(--the);border:1px solid var(--vach);border-radius:var(--bo);padding:14px 16px}
+.tong .so{font-family:"Bricolage Grotesque",sans-serif;font-size:26px;font-weight:700;line-height:1}
+.tong .so span{color:var(--mo);font-size:16px;font-weight:500}
+.tong .nhan{color:var(--nhat);font-size:13px;margin-top:4px}
+.thanh{height:6px;background:var(--vach);border-radius:99px;margin-top:12px;overflow:hidden}
+.thanh i{display:block;height:100%;background:var(--xong);border-radius:99px}
+
+.loc{display:flex;background:var(--the);border:1px solid var(--vach);border-radius:10px;padding:3px}
+.loc button{flex:1;border:0;background:none;color:var(--nhat);font:500 13px "Be Vietnam Pro",sans-serif;padding:7px 4px;border-radius:7px;cursor:pointer;transition:background .15s,color .15s}
+.loc button[aria-pressed="true"]{background:var(--chinh);color:var(--the)}
+.tim{width:100%;border:1px solid var(--vach);background:var(--the);color:var(--chu);border-radius:10px;padding:9px 12px;font:14px "Be Vietnam Pro",sans-serif}
+.tim:focus,.loc button:focus-visible,.muc-luc a:focus-visible,.the a:focus-visible,summary:focus-visible{outline:2px solid var(--chinh);outline-offset:2px}
+
+.muc-luc-tieu{font-size:12px;font-weight:600;color:var(--mo);text-transform:uppercase;letter-spacing:.08em;margin-bottom:6px}
+.muc-luc{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:2px}
+.muc-luc a{display:flex;justify-content:space-between;align-items:baseline;gap:8px;padding:8px 10px;border-radius:8px;text-decoration:none;transition:background .15s}
+.muc-luc a:hover{background:var(--chinh-nhat)}
+.muc-luc b{font-weight:600;font-size:14px}
+.muc-luc small{color:var(--mo);font-size:12px;white-space:nowrap}
+.chan{margin-top:auto;color:var(--mo);font-size:12px;line-height:1.5}
+
+.phai{padding:32px clamp(16px,4vw,48px) 80px;max-width:1000px;width:100%}
+.moc{background:var(--the);border:1px solid var(--vach);border-radius:var(--bo);padding:18px 20px;margin-bottom:40px;display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px 24px}
+.moc div small{display:block;color:var(--mo);font-size:12px;font-weight:600;text-transform:uppercase;letter-spacing:.06em}
+.moc div b{display:block;font-weight:600;margin-top:2px}
+.moc div span{color:var(--nhat);font-size:13px}
+.moc .canh{grid-column:1/-1;background:var(--luu-y-nhat);color:var(--luu-y);border-radius:8px;padding:10px 12px;font-size:14px}
+
+.nhom{margin-bottom:44px}
+.nhom-dau{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:6px 16px;padding-bottom:12px;border-bottom:1px solid var(--vach);margin-bottom:16px}
+.nhom-dau h2{font-size:24px;font-weight:700}
+.nhom-dau p{margin:0;color:var(--nhat);font-size:13px}
+.luoi{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:12px}
+.the{background:var(--the);border:1px solid var(--vach);border-radius:var(--bo);padding:16px 18px;display:flex;flex-direction:column;gap:8px}
+.the.tre{border-color:var(--luu-y)}
+.the-dau{display:flex;justify-content:space-between;align-items:flex-start;gap:10px}
+.the-dau b{font-size:16px;font-weight:600;line-height:1.35}
+.ngay-chip{flex:none;font-size:12px;font-weight:600;padding:3px 9px;border-radius:99px;background:var(--chinh-nhat);color:var(--chinh);white-space:nowrap}
+.ngay-chip.xong{background:var(--xong-nhat);color:var(--xong)}
+.ngay-chip.tre{background:var(--luu-y-nhat);color:var(--luu-y)}
+.meta{color:var(--nhat);font-size:13px}
+.byline{color:var(--mo);font-size:13px;margin-top:-4px}
+.link{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:13px;font-weight:500}
+.link a{color:var(--chinh);text-decoration:none;border-bottom:1px solid transparent}
+.link a:hover{border-bottom-color:currentColor}
+details{color:var(--nhat);font-size:13px}
+summary{cursor:pointer;width:max-content;color:var(--mo)}
+details p{margin:6px 0 0}
+.rong{color:var(--mo);font-size:14px;padding:8px 0}
+
+@media (max-width:860px){
+  .khung{grid-template-columns:1fr}
+  .trai{position:static;height:auto;border-right:0;border-bottom:1px solid var(--vach)}
+  .trai nav,.chan{display:none}
+}
+</style>
+</head>
+<body>
+<div class="khung">
+  <aside class="trai">
+    <div>
+      <h1>Kế hoạch Framer</h1>
+      <div class="cap-nhat" id="cap-nhat">Đang tải…</div>
+    </div>
+    <div class="tong">
+      <div class="so" id="so-ban">0 <span>/ 0</span></div>
+      <div class="nhan">món đang bán trên chợ / đã dựng xong</div>
+      <div class="thanh"><i id="thanh-ban" style="width:0"></i></div>
+    </div>
+    <div class="loc" role="group" aria-label="Lọc theo loại">
+      <button type="button" data-loai="" aria-pressed="true">Tất cả</button>
+      <button type="button" data-loai="Template" aria-pressed="false">Template</button>
+      <button type="button" data-loai="Component" aria-pressed="false">Component</button>
+    </div>
+    <input class="tim" id="tim" type="search" placeholder="Tìm tên, ngành…" aria-label="Tìm món">
+    <nav>
+      <div class="muc-luc-tieu">Nhóm</div>
+      <ul class="muc-luc" id="muc-luc"></ul>
+    </nav>
+    <div class="chan">Bảng tự cập nhật sau lượt robot 8h sáng. Số liệu lấy từ hàng đợi và hồ sơ từng món trên máy.</div>
+  </aside>
+  <main class="phai">
+    <section class="moc" id="moc" aria-label="Mốc sắp tới"></section>
+    <div id="cac-nhom"></div>
+  </main>
+</div>
+<script>
+const NHOM = [
+  ["sap-dang", "Sắp đăng", "Đã chốt tên, giá, Polar. Robot điền form theo ngày, chị bấm Publish."],
+  ["dang-ban", "Đang bán", "Đã lên chợ Framer."],
+  ["cho-duyet", "Chờ chị duyệt", "Đã dựng, chờ chị xem và sửa trước khi đăng."],
+  ["ke-hoach", "Chờ điểm dừng 15/12", "Chưa dựng. Chỉ dựng những món được chọn ở điểm dừng 15/12."],
+  ["hoan", "Hoãn", "Để sang tháng 1 hoặc thay bằng món khác."],
+];
+const bayGio = new Date(), homNay = new Date(); homNay.setHours(0,0,0,0);
+const daTre = d => d && (d < homNay || (d.getTime() === homNay.getTime() && bayGio.getHours() >= 9));
+const ngay = s => { if(!s) return null; const [y,m,d] = s.split("-").map(Number); return new Date(y, m-1, d); };
+const ddmm = s => { const d = ngay(s); return d ? `${d.getDate()}/${d.getMonth()+1}` : ""; };
+const tien = g => g === 0 ? "Free" : (g ? g + "$" : "");
+const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+let MON = [], loai = "", tu = "";
+
+function the(m){
+  const d = ngay(m.ngay_nop);
+  const tre = m.nhom === "sap-dang" && daTre(d);
+  let chip = "";
+  if (m.nhom === "dang-ban") chip = `<span class="ngay-chip xong">Lên chợ ${ddmm(m.ngay_nop)}</span>`;
+  else if (m.nhom === "sap-dang" && d) chip = tre ? `<span class="ngay-chip tre">Trễ từ ${ddmm(m.ngay_nop)}</span>` : `<span class="ngay-chip">Đăng ${ddmm(m.ngay_nop)}</span>`;
+  const meta = [m.loai, m.nganh, tien(m.gia)].filter(Boolean).join(" · ");
+  const link = [[m.cho,"Trên chợ"],[m.xem,"Xem thử"],[m.video,"Video"],[m.polar,"Polar"]]
+    .filter(x => x[0]).map(x => `<a href="${esc(x[0])}" target="_blank" rel="noopener">${x[1]}</a>`).join("");
+  return `<article class="the${tre ? " tre" : ""}">
+    <div class="the-dau"><b>${esc(m.ten)}</b>${chip}</div>
+    <div class="meta">${esc(meta)}</div>
+    ${m.byline ? `<div class="byline">${esc(m.byline)}</div>` : ""}
+    ${link ? `<div class="link">${link}</div>` : ""}
+    ${m.ghi ? `<details><summary>Ghi chú</summary><p>${esc(m.ghi)}</p></details>` : ""}
+  </article>`;
+}
+
+function sap(nhom, ds){
+  if (nhom === "dang-ban") return ds.sort((a,b) => (b.ngay_nop||"").localeCompare(a.ngay_nop||""));
+  if (nhom === "sap-dang" || nhom === "cho-duyet") return ds.sort((a,b) => (a.ngay_nop||"9").localeCompare(b.ngay_nop||"9"));
+  return ds.sort((a,b) => a.ten.localeCompare(b.ten));
+}
+
+function moc(){
+  const cho = MON.filter(m => m.nhom === "sap-dang" && m.ngay_nop).sort((a,b) => a.ngay_nop.localeCompare(b.ngay_nop));
+  const o = (nhan, l) => {
+    const m = cho.find(x => x.loai === l);
+    if (!m) return `<div><small>${nhan}</small><b>Chưa xếp</b></div>`;
+    const tre = daTre(ngay(m.ngay_nop));
+    return `<div><small>${nhan}</small><b>${esc(m.ten)}</b><span>Lịch ${ddmm(m.ngay_nop)}${tre ? ", đang trễ" : ""}</span></div>`;
+  };
+  const treT = cho.filter(m => m.loai === "Template" && daTre(ngay(m.ngay_nop))).length;
+  const treC = cho.filter(m => m.loai === "Component" && daTre(ngay(m.ngay_nop))).length;
+  let h = o("Template tiếp theo", "Template") + o("Component tiếp theo", "Component");
+  h += `<div><small>Điểm dừng</small><b>8/12 xem số, 15/12 chọn món mới</b><span>Thứ Hai gửi 3 ảnh số liệu</span></div>`;
+  if (treT) h += `<div class="canh">${treT} template đang trễ lịch vì Framer giới hạn số template mỗi tuần. Robot đăng lần lượt theo thứ tự trên, mỗi sáng một món, khi chợ mở lượt mới.</div>`;
+  if (treC) h += `<div class="canh">${treC} component đang trễ lịch. Robot đăng dần, mỗi sáng một món.</div>`;
+  document.getElementById("moc").innerHTML = h;
+}
+
+function ve(){
+  const loc = MON.filter(m => (!loai || m.loai === loai) &&
+    (!tu || (m.ten + " " + (m.ten_goc||"") + " " + m.nganh + " " + m.byline).toLowerCase().includes(tu)));
+  let h = "", ml = "";
+  for (const [id, ten, mo] of NHOM){
+    const ds = sap(id, loc.filter(m => m.nhom === id));
+    ml += `<li><a href="#${id}"><b>${ten}</b><small>${ds.length}</small></a></li>`;
+    h += `<section class="nhom" id="${id}"><div class="nhom-dau"><h2>${ten}</h2><p>${ds.length} món. ${mo}</p></div>
+      ${ds.length ? `<div class="luoi">${ds.map(the).join("")}</div>` : `<div class="rong">Không có món nào khớp.</div>`}</section>`;
+  }
+  document.getElementById("cac-nhom").innerHTML = h;
+  document.getElementById("muc-luc").innerHTML = ml;
+}
+
+document.querySelectorAll(".loc button").forEach(b => b.addEventListener("click", () => {
+  document.querySelectorAll(".loc button").forEach(x => x.setAttribute("aria-pressed", x === b));
+  loai = b.dataset.loai; ve();
+}));
+document.getElementById("tim").addEventListener("input", e => { tu = e.target.value.trim().toLowerCase(); ve(); });
+
+fetch("data.json?t=" + Date.now()).then(r => r.json()).then(d => {
+  MON = d.mon;
+  const t = new Date(d.cap_nhat);
+  document.getElementById("cap-nhat").textContent = `Cập nhật ${t.getHours()}:${String(t.getMinutes()).padStart(2,"0")} ngày ${t.getDate()}/${t.getMonth()+1}/${t.getFullYear()}`;
+  const ban = MON.filter(m => m.nhom === "dang-ban").length;
+  const xong = MON.filter(m => ["dang-ban","sap-dang","cho-duyet"].includes(m.nhom)).length;
+  document.getElementById("so-ban").innerHTML = `${ban} <span>/ ${xong}</span>`;
+  document.getElementById("thanh-ban").style.width = (xong ? ban / xong * 100 : 0) + "%";
+  moc(); ve();
+}).catch(() => { document.getElementById("cap-nhat").textContent = "Không tải được dữ liệu."; });
+</script>
+</body>
+</html>
