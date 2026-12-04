@@ -1,5 +1,5 @@
 {
- "cap_nhat": "2026-12-04T19:28",
+ "cap_nhat": "2026-12-04T20:19",
  "mon": [
   {
    "id": "studio",
@@ -713,13 +713,13 @@
    "nganh": "AI",
    "byline": "AI SaaS website with pricing, blog",
    "gia": 79,
-   "nhom": "cho-duyet",
-   "ngay_nop": "2026-12-17",
+   "nhom": "sap-dang",
+   "ngay_nop": null,
    "cho": "",
    "xem": "https://collaborative-sheet-845687.framer.app",
    "video": "",
    "polar": "",
-   "ghi": "Bản xem dựng 26-27/11, chấm độc lập 78 → 90, chờ Trang duyệt"
+   "ghi": ""
   },
   {
    "id": "pricing-toggle-cmp",
