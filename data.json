@@ -1,5 +1,5 @@
 {
- "cap_nhat": "2026-12-04T23:29",
+ "cap_nhat": "2026-12-05T10:31",
  "mon": [
   {
    "id": "studio",
@@ -372,14 +372,14 @@
   {
    "id": "hover-reveal-list-cmp",
    "ten": "Hover Image Reveal",
-   "ten_goc": "Hover Image Reveal",
+   "ten_goc": "Cursor Image List",
    "loai": "Component",
    "nganh": "Effect",
    "byline": "Project list, image follows cursor",
    "gia": 9,
-   "nhom": "sap-dang",
+   "nhom": "dang-ban",
    "ngay_nop": "2026-12-05",
-   "cho": "",
+   "cho": "https://www.framer.com/marketplace/components/cursor-image-list/",
    "xem": "https://minimum-reflect-326222.framer.app",
    "video": "",
    "polar": "https://buy.polar.sh/polar_cl_ahUGQzRcPm7ROMeargGhU3bjSjra4oa9OQJp91rBBHy",
@@ -717,7 +717,7 @@
    "ngay_nop": null,
    "cho": "",
    "xem": "https://collaborative-sheet-845687.framer.app",
-   "video": "",
+   "video": "https://youtu.be/0HnJ4IojBBs",
    "polar": "https://buy.polar.sh/polar_cl_yl7RhI1Q5usoiM96Aw99h4FD5aavFnvDZQDsX07t2PN",
    "ghi": ""
   },
