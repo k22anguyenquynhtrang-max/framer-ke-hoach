@@ -1,5 +1,5 @@
 {
- "cap_nhat": "2026-12-05T10:31",
+ "cap_nhat": "2026-12-05T10:32",
  "mon": [
   {
    "id": "studio",
@@ -371,7 +371,7 @@
   },
   {
    "id": "hover-reveal-list-cmp",
-   "ten": "Hover Image Reveal",
+   "ten": "Cursor Image List",
    "ten_goc": "Cursor Image List",
    "loai": "Component",
    "nganh": "Effect",
@@ -714,7 +714,7 @@
    "byline": "AI SaaS website with pricing, blog",
    "gia": 79,
    "nhom": "sap-dang",
-   "ngay_nop": null,
+   "ngay_nop": "2027-03-23",
    "cho": "",
    "xem": "https://collaborative-sheet-845687.framer.app",
    "video": "https://youtu.be/0HnJ4IojBBs",
