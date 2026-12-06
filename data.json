@@ -1,5 +1,5 @@
 {
- "cap_nhat": "2026-12-06T15:32",
+ "cap_nhat": "2026-12-06T16:11",
  "mon": [
   {
    "id": "studio",
@@ -681,13 +681,13 @@
    "nganh": "AI / Startup",
    "byline": "Free coming soon page for AI apps",
    "gia": 0,
-   "nhom": "cho-duyet",
-   "ngay_nop": "2026-12-16",
+   "nhom": "sap-dang",
+   "ngay_nop": "2027-03-30",
    "cho": "",
    "xem": "https://inquisitive-planet-312811.framer.app",
    "video": "",
    "polar": "",
-   "ghi": "24/11 ban xem xong (free), ten Early Access Page. Ban 79$ agentive cho Trang chot font/mau."
+   "ghi": ""
   },
   {
    "id": "waitlist-form-cmp",
@@ -745,13 +745,13 @@
    "nganh": "SaaS",
    "byline": "SaaS site with changelog and docs",
    "gia": 69,
-   "nhom": "cho-duyet",
-   "ngay_nop": "2026-12-18",
+   "nhom": "sap-dang",
+   "ngay_nop": "2027-04-06",
    "cho": "",
    "xem": "https://able-standards-702716.framer.app",
    "video": "",
    "polar": "",
-   "ghi": "24/11 ban xem xong, de xuat 79$, ten Docs & Changelog Kit."
+   "ghi": ""
   },
   {
    "id": "changelog-feed-cmp",
@@ -761,13 +761,13 @@
    "nganh": "CMS",
    "byline": "CMS release notes with tag filter",
    "gia": 12,
-   "nhom": "cho-duyet",
-   "ngay_nop": "2026-12-16",
+   "nhom": "sap-dang",
+   "ngay_nop": "2026-12-17",
    "cho": "",
    "xem": "https://physical-noodles-693006.framer.app",
    "video": "",
    "polar": "",
-   "ghi": "24/11 xong, cham 82-90."
+   "ghi": ""
   },
   {
    "id": "counsel-solo-tpl",
@@ -777,13 +777,13 @@
    "nganh": "Consulting",
    "byline": "Consultant site with call booking",
    "gia": 69,
-   "nhom": "cho-duyet",
-   "ngay_nop": "2026-12-19",
+   "nhom": "sap-dang",
+   "ngay_nop": "2027-04-13",
    "cho": "",
    "xem": "https://mobile-essentials-740099.framer.app",
    "video": "",
    "polar": "",
-   "ghi": "24/11 ban xem xong, de xuat 79$."
+   "ghi": ""
   },
   {
    "id": "call-booker-cmp",
@@ -793,13 +793,13 @@
    "nganh": "Form",
    "byline": "Styled Cal.com / Calendly popup",
    "gia": 9,
-   "nhom": "cho-duyet",
-   "ngay_nop": "2026-12-17",
+   "nhom": "sap-dang",
+   "ngay_nop": "2026-12-18",
    "cho": "",
    "xem": "https://giant-watching-157390.framer.app",
    "video": "",
    "polar": "",
-   "ghi": "24/11 xong, cham 81-92."
+   "ghi": ""
   },
   {
    "id": "growth-desk-tpl",
@@ -809,13 +809,13 @@
    "nganh": "Marketing",
    "byline": "Agency site with case study stats",
    "gia": 69,
-   "nhom": "cho-duyet",
-   "ngay_nop": "2026-12-20",
+   "nhom": "sap-dang",
+   "ngay_nop": "2027-04-20",
    "cho": "",
    "xem": "https://ambiguous-retention-878915.framer.app",
    "video": "",
    "polar": "",
-   "ghi": "Bản xem dựng 26-27/11, chấm độc lập 79 → 90, chờ Trang duyệt"
+   "ghi": ""
   },
   {
    "id": "logo-ticker-cmp",
@@ -825,13 +825,13 @@
    "nganh": "Effect",
    "byline": "Infinite logo ticker, hover pause",
    "gia": 0,
-   "nhom": "cho-duyet",
-   "ngay_nop": "2026-12-18",
+   "nhom": "sap-dang",
+   "ngay_nop": "2026-12-19",
    "cho": "",
    "xem": "https://bright-ideas-457100.framer.app",
    "video": "",
    "polar": "",
-   "ghi": "Bản bán dựng 26-27/11, chấm độc lập 84 → 91, chờ Trang duyệt"
+   "ghi": ""
   },
   {
    "id": "ledger-light-tpl",
@@ -841,13 +841,13 @@
    "nganh": "Professional services",
    "byline": "Accountant site with tax deadlines",
    "gia": 59,
-   "nhom": "cho-duyet",
-   "ngay_nop": "2026-12-21",
+   "nhom": "sap-dang",
+   "ngay_nop": "2027-04-27",
    "cho": "",
    "xem": "https://soft-stegosaurus-931717.framer.app",
    "video": "",
    "polar": "",
-   "ghi": "Bản xem dựng 26-27/11, chấm độc lập 76 → 90, chờ Trang duyệt"
+   "ghi": ""
   },
   {
    "id": "quote-estimator-cmp",
@@ -857,13 +857,13 @@
    "nganh": "Form",
    "byline": "Price quote calculator form",
    "gia": 15,
-   "nhom": "cho-duyet",
-   "ngay_nop": "2026-12-19",
+   "nhom": "sap-dang",
+   "ngay_nop": "2026-12-20",
    "cho": "",
    "xem": "https://sweet-snow-727195.framer.app",
    "video": "",
    "polar": "",
-   "ghi": "Bản bán dựng 26-27/11, chấm độc lập 78 → 89, chờ Trang duyệt"
+   "ghi": ""
   },
   {
    "id": "oakroom-tpl",
@@ -873,13 +873,13 @@
    "nganh": "Interior",
    "byline": "Interior studio site with projects",
    "gia": 69,
-   "nhom": "cho-duyet",
-   "ngay_nop": "2026-12-22",
+   "nhom": "sap-dang",
+   "ngay_nop": "2027-05-04",
    "cho": "",
    "xem": "https://grey-colleagues-654749.framer.app",
    "video": "",
    "polar": "",
-   "ghi": "Bản xem dựng 26-27/11, chấm độc lập 78 → 87, chờ Trang duyệt"
+   "ghi": ""
   },
   {
    "id": "room-hotspots-cmp",
@@ -889,13 +889,13 @@
    "nganh": "Interactive",
    "byline": "Product tags on a room photo",
    "gia": 12,
-   "nhom": "cho-duyet",
-   "ngay_nop": "2026-12-20",
+   "nhom": "sap-dang",
+   "ngay_nop": "2026-12-21",
    "cho": "",
    "xem": "https://genuine-hand-404891.framer.app",
    "video": "",
    "polar": "",
-   "ghi": "Bản bán dựng 26-27/11, chấm độc lập 84 → 87, chờ Trang duyệt"
+   "ghi": ""
   },
   {
    "id": "grainwood-tpl",
@@ -905,13 +905,13 @@
    "nganh": "Furniture",
    "byline": "Furniture maker site with filters",
    "gia": 69,
-   "nhom": "cho-duyet",
-   "ngay_nop": "2026-12-23",
+   "nhom": "sap-dang",
+   "ngay_nop": "2027-05-11",
    "cho": "",
    "xem": "https://voluntary-opportunities-745555.framer.app",
    "video": "",
    "polar": "",
-   "ghi": "Bản xem dựng 26-27/11, chấm độc lập 77 → 88, chờ Trang duyệt"
+   "ghi": ""
   },
   {
    "id": "swatch-picker-cmp",
