@@ -1,5 +1,5 @@
 {
- "cap_nhat": "2026-12-06T11:47",
+ "cap_nhat": "2026-12-06T15:32",
  "mon": [
   {
    "id": "studio",
@@ -227,7 +227,7 @@
   },
   {
    "id": "casebook-folio-tpl",
-   "ten": "Casebook",
+   "ten": "Casebook Folio",
    "ten_goc": "Case Study Portfolio",
    "loai": "Template",
    "nganh": "Portfolio / Designer",
@@ -467,8 +467,8 @@
   },
   {
    "id": "rsvp-pro-cmp",
-   "ten": "Wedding RSVP Form",
-   "ten_goc": "Wedding RSVP Form",
+   "ten": "Guest RSVP",
+   "ten_goc": "Guest RSVP",
    "loai": "Component",
    "nganh": "Form",
    "byline": "RSVP with guest count and meals",
@@ -499,8 +499,8 @@
   },
   {
    "id": "before-after-cmp",
-   "ten": "Image Compare Slider",
-   "ten_goc": "Image Compare Slider",
+   "ten": "Drag Compare Slider",
+   "ten_goc": "Drag Compare Slider",
    "loai": "Component",
    "nganh": "Interactive",
    "byline": "Before/after photo slider",
