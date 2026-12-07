@@ -1,5 +1,5 @@
 {
- "cap_nhat": "2026-12-06T16:11",
+ "cap_nhat": "2026-12-07T13:20",
  "mon": [
   {
    "id": "studio",
@@ -409,9 +409,9 @@
    "nganh": "Interactive",
    "byline": "Drag-and-drop photo board",
    "gia": 0,
-   "nhom": "sap-dang",
+   "nhom": "dang-ban",
    "ngay_nop": "2026-12-07",
-   "cho": "",
+   "cho": "https://www.framer.com/marketplace/components/draggable-moodboard/",
    "xem": "https://easier-rules-433203.framer.app",
    "video": "",
    "polar": "",
