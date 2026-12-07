@@ -1,5 +1,5 @@
 {
- "cap_nhat": "2026-12-07T13:20",
+ "cap_nhat": "2026-12-07T15:20",
  "mon": [
   {
    "id": "studio",
@@ -675,7 +675,7 @@
   },
   {
    "id": "waitlist-zero-tpl",
-   "ten": "AI Startup Waitlist",
+   "ten": "Early Access Page",
    "ten_goc": "AI Startup Waitlist",
    "loai": "Template",
    "nganh": "AI / Startup",
@@ -685,7 +685,7 @@
    "ngay_nop": "2027-03-30",
    "cho": "",
    "xem": "https://inquisitive-planet-312811.framer.app",
-   "video": "",
+   "video": "https://youtu.be/JRqskaNTYwk",
    "polar": "",
    "ghi": ""
   },
