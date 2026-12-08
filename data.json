@@ -1,5 +1,5 @@
 {
- "cap_nhat": "2026-12-08T12:36",
+ "cap_nhat": "2026-12-08T13:25",
  "mon": [
   {
    "id": "studio",
@@ -233,9 +233,9 @@
    "nganh": "Portfolio / Designer",
    "byline": "UX case study portfolio with CMS",
    "gia": 59,
-   "nhom": "sap-dang",
+   "nhom": "dang-ban",
    "ngay_nop": "2026-12-08",
-   "cho": "",
+   "cho": "https://www.framer.com/marketplace/templates/casebook-folio/",
    "xem": "https://forgiving-weekend-795779.framer.app",
    "video": "https://youtu.be/oRSV5J7JMF0",
    "polar": "https://buy.polar.sh/polar_cl_C2HRwRD7WsLvhdp435YR2e5CC0aofWPRUW3a9184KRT",
@@ -569,9 +569,9 @@
    "nganh": "Section",
    "byline": "Conference schedule with day tabs",
    "gia": 12,
-   "nhom": "sap-dang",
+   "nhom": "dang-ban",
    "ngay_nop": "2026-12-08",
-   "cho": "",
+   "cho": "https://www.framer.com/marketplace/components/multi-day-agenda/",
    "xem": "https://yummy-signposts-882921.framer.app",
    "video": "",
    "polar": "https://buy.polar.sh/polar_cl_YvZEzHdmka1NUaIomXRoXzWgIJ4kSEYFgCRNs0Dur42",
