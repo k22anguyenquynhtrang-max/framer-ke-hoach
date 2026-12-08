@@ -1,5 +1,5 @@
 {
- "cap_nhat": "2026-12-08T08:01",
+ "cap_nhat": "2026-12-08T12:36",
  "mon": [
   {
    "id": "studio",
@@ -743,14 +743,14 @@
    "ten_goc": "SaaS Website & Docs",
    "loai": "Template",
    "nganh": "SaaS",
-   "byline": "SaaS site with changelog and docs",
+   "byline": "Product site, docs and changelog",
    "gia": 69,
    "nhom": "sap-dang",
    "ngay_nop": "2027-04-06",
    "cho": "",
    "xem": "https://able-standards-702716.framer.app",
-   "video": "",
-   "polar": "",
+   "video": "https://youtu.be/3lNrgypRVEE",
+   "polar": "https://buy.polar.sh/polar_cl_8CajYEjbboNqCgZj7AqGbjM6O01CjX9zb5fz62Msv7M",
    "ghi": ""
   },
   {
