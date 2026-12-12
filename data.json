@@ -1,5 +1,5 @@
 {
- "cap_nhat": "2026-12-12T12:18",
+ "cap_nhat": "2026-12-12T14:55",
  "mon": [
   {
    "id": "studio",
@@ -601,9 +601,9 @@
    "nganh": "Booking",
    "byline": "Booking calendar with time slots",
    "gia": 15,
-   "nhom": "sap-dang",
+   "nhom": "dang-ban",
    "ngay_nop": "2026-12-12",
-   "cho": "",
+   "cho": "https://www.framer.com/marketplace/components/time-slot-booking/",
    "xem": "https://just-phoenix-433732.framer.app",
    "video": "",
    "polar": "https://buy.polar.sh/polar_cl_8oqYfeHDfbsRzYxBXFxvlVKLQXzFPlSsgRS702F39Ay",
