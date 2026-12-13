@@ -1,5 +1,5 @@
 {
- "cap_nhat": "2026-12-12T22:26",
+ "cap_nhat": "2026-12-13T15:01",
  "mon": [
   {
    "id": "studio",
@@ -473,9 +473,9 @@
    "nganh": "Form",
    "byline": "RSVP with guest count and meals",
    "gia": 12,
-   "nhom": "sap-dang",
+   "nhom": "dang-ban",
    "ngay_nop": "2026-12-13",
-   "cho": "",
+   "cho": "https://www.framer.com/marketplace/components/guest-rsvp/",
    "xem": "https://overly-standards-897398.framer.app",
    "video": "",
    "polar": "https://buy.polar.sh/polar_cl_SkB7NAlHALiooGLkfuS9WgAnr4WjuZoCxsLTx2fhyH4",
