@@ -1,5 +1,5 @@
 {
- "cap_nhat": "2026-12-14T04:55",
+ "cap_nhat": "2026-12-14T15:07",
  "mon": [
   {
    "id": "studio",
@@ -697,9 +697,9 @@
    "nganh": "Form",
    "byline": "Email waitlist with success state",
    "gia": 0,
-   "nhom": "sap-dang",
+   "nhom": "dang-ban",
    "ngay_nop": "2026-12-14",
-   "cho": "",
+   "cho": "https://www.framer.com/marketplace/components/waitlist-signup-form/",
    "xem": "https://healthy-difference-747027.framer.app",
    "video": "",
    "polar": "",
