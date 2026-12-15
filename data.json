@@ -1,5 +1,5 @@
 {
- "cap_nhat": "2026-12-14T15:07",
+ "cap_nhat": "2026-12-15T13:32",
  "mon": [
   {
    "id": "studio",
@@ -265,9 +265,9 @@
    "nganh": "Resume",
    "byline": "Free one-page CV and resume site",
    "gia": 0,
-   "nhom": "sap-dang",
+   "nhom": "dang-ban",
    "ngay_nop": "2026-12-15",
-   "cho": "",
+   "cho": "https://www.framer.com/marketplace/templates/hireline-cv/",
    "xem": "https://tender-diversity-885479.framer.app",
    "video": "https://youtu.be/scLjrAf_HAY",
    "polar": "",
@@ -787,7 +787,7 @@
   },
   {
    "id": "call-booker-cmp",
-   "ten": "Call Booking Embed",
+   "ten": "Call Booking Card",
    "ten_goc": "Call Booking Embed",
    "loai": "Component",
    "nganh": "Form",
