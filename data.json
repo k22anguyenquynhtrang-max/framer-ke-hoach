@@ -1,5 +1,5 @@
 {
- "cap_nhat": "2026-12-17T09:20",
+ "cap_nhat": "2026-12-17T13:56",
  "mon": [
   {
    "id": "studio",
@@ -505,9 +505,9 @@
    "nganh": "Interactive",
    "byline": "Before/after photo slider",
    "gia": 9,
-   "nhom": "sap-dang",
-   "ngay_nop": "2026-12-16",
-   "cho": "",
+   "nhom": "dang-ban",
+   "ngay_nop": "2026-12-17",
+   "cho": "https://www.framer.com/marketplace/components/drag-compare-slider/",
    "xem": "https://professional-lettuce-542130.framer.app",
    "video": "",
    "polar": "https://buy.polar.sh/polar_cl_E70dwZI74KGApymD90hzwoGBRKWHGnBspMtf11yJG31",
