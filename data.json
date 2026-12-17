@@ -1,5 +1,5 @@
 {
- "cap_nhat": "2026-12-17T08:47",
+ "cap_nhat": "2026-12-17T09:20",
  "mon": [
   {
    "id": "studio",
@@ -824,7 +824,7 @@
    "loai": "Component",
    "nganh": "Effect",
    "byline": "Infinite logo ticker, hover pause",
-   "gia": 15,
+   "gia": 5,
    "nhom": "sap-dang",
    "ngay_nop": "2026-12-19",
    "cho": "",
@@ -856,7 +856,7 @@
    "loai": "Component",
    "nganh": "Form",
    "byline": "Price quote calculator form",
-   "gia": 15,
+   "gia": 6,
    "nhom": "sap-dang",
    "ngay_nop": "2026-12-20",
    "cho": "",
