@@ -1,5 +1,5 @@
 {
- "cap_nhat": "2026-12-19T08:20",
+ "cap_nhat": "2026-12-21T08:03",
  "mon": [
   {
    "id": "studio",
@@ -794,7 +794,7 @@
    "byline": "Styled Cal.com / Calendly popup",
    "gia": 0,
    "nhom": "sap-dang",
-   "ngay_nop": "2026-12-18",
+   "ngay_nop": "2026-12-20",
    "cho": "",
    "xem": "https://giant-watching-157390.framer.app",
    "video": "",
@@ -824,9 +824,9 @@
    "loai": "Component",
    "nganh": "Effect",
    "byline": "Infinite logo ticker, hover pause",
-   "gia": 5,
+   "gia": 10,
    "nhom": "sap-dang",
-   "ngay_nop": "2026-12-19",
+   "ngay_nop": "",
    "cho": "",
    "xem": "https://bright-ideas-457100.framer.app",
    "video": "",
@@ -856,9 +856,9 @@
    "loai": "Component",
    "nganh": "Form",
    "byline": "Price quote calculator form",
-   "gia": 6,
+   "gia": 10,
    "nhom": "sap-dang",
-   "ngay_nop": "2026-12-20",
+   "ngay_nop": "",
    "cho": "",
    "xem": "https://sweet-snow-727195.framer.app",
    "video": "",
@@ -888,9 +888,9 @@
    "loai": "Component",
    "nganh": "Interactive",
    "byline": "Product tags on a room photo",
-   "gia": 12,
+   "gia": 0,
    "nhom": "sap-dang",
-   "ngay_nop": "2026-12-21",
+   "ngay_nop": "",
    "cho": "",
    "xem": "https://genuine-hand-404891.framer.app",
    "video": "",
@@ -2016,6 +2016,22 @@
    "video": "",
    "polar": "",
    "ghi": "Làm 2 ngày 26–27/12. Cho: cặp đôi, người làm web cưới. Vì sao: 0 plugin RSVP; 'save the date website' tháng 1 = 141. Khác: chèn form RSVP, đếm ngược, lịch ngày cưới, tạo collection khách mời trong 1 plugin. (Nguồn: R1)"
+  },
+  {
+   "id": "skill-years-cmp",
+   "ten": "Skill Years",
+   "ten_goc": "Skill Years",
+   "loai": "Component",
+   "nganh": "Resume / Portfolio",
+   "byline": "",
+   "gia": 5,
+   "nhom": "cho-duyet",
+   "ngay_nop": "",
+   "cho": "",
+   "xem": "https://coral-velociraptor-990937.framer.app",
+   "video": "",
+   "polar": "",
+   "ghi": "19/12 dòng component hồ sơ nghề nghiệp sau đơn đầu Experience Timeline (Trang duyệt hướng 19/12). Tên tạm, chưa kiểm trùng tên (luật 47). | 19/12 Trang chốt giá 5$."
   }
  ]
 }
