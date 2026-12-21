@@ -1,5 +1,5 @@
 {
- "cap_nhat": "2026-12-21T08:03",
+ "cap_nhat": "2026-12-21T13:44",
  "mon": [
   {
    "id": "studio",
@@ -2032,6 +2032,22 @@
    "video": "",
    "polar": "",
    "ghi": "19/12 dòng component hồ sơ nghề nghiệp sau đơn đầu Experience Timeline (Trang duyệt hướng 19/12). Tên tạm, chưa kiểm trùng tên (luật 47). | 19/12 Trang chốt giá 5$."
+  },
+  {
+   "id": "credentials-cmp",
+   "ten": "Credentials",
+   "ten_goc": "Credentials",
+   "loai": "Component",
+   "nganh": "Resume / Portfolio",
+   "byline": "",
+   "gia": 0,
+   "nhom": "cho-duyet",
+   "ngay_nop": "",
+   "cho": "",
+   "xem": "https://alive-cake-580146.framer.app",
+   "video": "",
+   "polar": "",
+   "ghi": "19/12 dòng component hồ sơ nghề nghiệp sau đơn đầu Experience Timeline (Trang duyệt hướng 19/12). Tên tạm, chưa kiểm trùng tên (luật 47)."
   }
  ]
 }
