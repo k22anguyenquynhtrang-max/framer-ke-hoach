@@ -1,5 +1,5 @@
 {
- "cap_nhat": "2026-12-21T13:44",
+ "cap_nhat": "2026-12-22T08:06",
  "mon": [
   {
    "id": "studio",
@@ -793,9 +793,9 @@
    "nganh": "Form",
    "byline": "Styled Cal.com / Calendly popup",
    "gia": 0,
-   "nhom": "sap-dang",
+   "nhom": "dang-ban",
    "ngay_nop": "2026-12-20",
-   "cho": "",
+   "cho": "https://www.framer.com/marketplace/components/call-booking-card/",
    "xem": "https://giant-watching-157390.framer.app",
    "video": "",
    "polar": "",
@@ -2025,13 +2025,13 @@
    "nganh": "Resume / Portfolio",
    "byline": "",
    "gia": 5,
-   "nhom": "cho-duyet",
-   "ngay_nop": "",
+   "nhom": "sap-dang",
+   "ngay_nop": "2026-12-22",
    "cho": "",
    "xem": "https://coral-velociraptor-990937.framer.app",
    "video": "",
-   "polar": "",
-   "ghi": "19/12 dòng component hồ sơ nghề nghiệp sau đơn đầu Experience Timeline (Trang duyệt hướng 19/12). Tên tạm, chưa kiểm trùng tên (luật 47). | 19/12 Trang chốt giá 5$."
+   "polar": "https://buy.polar.sh/polar_cl_EzlWu8hIpWzzKXWgioiX2lXNumrTcFJQm50Yb3URJtS",
+   "ghi": ""
   },
   {
    "id": "credentials-cmp",
@@ -2041,13 +2041,13 @@
    "nganh": "Resume / Portfolio",
    "byline": "",
    "gia": 0,
-   "nhom": "cho-duyet",
-   "ngay_nop": "",
+   "nhom": "sap-dang",
+   "ngay_nop": "2026-12-23",
    "cho": "",
    "xem": "https://alive-cake-580146.framer.app",
    "video": "",
    "polar": "",
-   "ghi": "19/12 dòng component hồ sơ nghề nghiệp sau đơn đầu Experience Timeline (Trang duyệt hướng 19/12). Tên tạm, chưa kiểm trùng tên (luật 47)."
+   "ghi": ""
   }
  ]
 }
