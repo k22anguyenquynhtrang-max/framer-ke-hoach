@@ -1,5 +1,5 @@
 {
- "cap_nhat": "2026-12-22T08:06",
+ "cap_nhat": "2026-12-22T13:37",
  "mon": [
   {
    "id": "studio",
@@ -394,7 +394,7 @@
    "byline": "Artist portfolio with print shop",
    "gia": 59,
    "nhom": "sap-dang",
-   "ngay_nop": "2027-01-12",
+   "ngay_nop": "2027-01-19",
    "cho": "",
    "xem": "https://invigorated-gift-053832.framer.app",
    "video": "https://youtu.be/9BV4m54wjz8",
@@ -823,14 +823,14 @@
    "ten_goc": "Two-Row Logo Marquee",
    "loai": "Component",
    "nganh": "Effect",
-   "byline": "Infinite logo ticker, hover pause",
+   "byline": "Logo strip with Pause and captions",
    "gia": 10,
    "nhom": "sap-dang",
-   "ngay_nop": "",
+   "ngay_nop": "2026-12-24",
    "cho": "",
    "xem": "https://bright-ideas-457100.framer.app",
    "video": "",
-   "polar": "",
+   "polar": "https://buy.polar.sh/polar_cl_H1sSfjbe2CU4FvdzZDcRHFHdcM0urz1c2kFx10XDb6w",
    "ghi": ""
   },
   {
@@ -855,14 +855,14 @@
    "ten_goc": "Quote Slip",
    "loai": "Component",
    "nganh": "Form",
-   "byline": "Price quote calculator form",
+   "byline": "Price quote form with reopen link",
    "gia": 10,
    "nhom": "sap-dang",
-   "ngay_nop": "",
+   "ngay_nop": "2026-12-25",
    "cho": "",
    "xem": "https://sweet-snow-727195.framer.app",
    "video": "",
-   "polar": "",
+   "polar": "https://buy.polar.sh/polar_cl_iexwEUuZNE01tdmboPGNxJEonK6XnyANGZeiX2cm4Z5",
    "ghi": ""
   },
   {
@@ -890,7 +890,7 @@
    "byline": "Product tags on a room photo",
    "gia": 0,
    "nhom": "sap-dang",
-   "ngay_nop": "",
+   "ngay_nop": "2026-12-26",
    "cho": "",
    "xem": "https://genuine-hand-404891.framer.app",
    "video": "",
@@ -1257,13 +1257,13 @@
    "nganh": "Portfolio (không phải designer)",
    "byline": "",
    "gia": 39,
-   "nhom": "sap-dang",
-   "ngay_nop": "2027-01-19",
+   "nhom": "cho-duyet",
+   "ngay_nop": "2027-01-12",
    "cho": "",
-   "xem": "",
+   "xem": "https://delicate-level-946454.framer.app",
    "video": "",
    "polar": "",
-   "ghi": ""
+   "ghi": "Cho: PM, marketer, analyst đổi việc đầu năm. Vì sao: 'portfolio website' tháng 1 = 109 (Google Trends), mẫu hiện có đều nhắm designer. Khác: case study kể bằng số và quyết định, không cần ảnh đẹp; có bản in ra CV. Dễ sửa: thêm dự án = thêm 1 dòng CMS. Kèm bản…"
   },
   {
    "id": "comp-card-tpl",
