@@ -1,5 +1,5 @@
 {
- "cap_nhat": "2026-12-23T08:42",
+ "cap_nhat": "2026-12-23T09:07",
  "mon": [
   {
    "id": "studio",
@@ -2064,6 +2064,22 @@
    "video": "",
    "polar": "https://buy.polar.sh/polar_cl_Bulfr69eRWaITO53B708y2G1byoQ7WvbincEz3f36AI",
    "ghi": ""
+  },
+  {
+   "id": "career-span-cmp",
+   "ten": "Career Span Bar",
+   "ten_goc": "Career Span Bar",
+   "loai": "Component",
+   "nganh": "Resume / Portfolio",
+   "byline": "",
+   "gia": 12,
+   "nhom": "cho-duyet",
+   "ngay_nop": "",
+   "cho": "",
+   "xem": "https://azure-tests-563036.framer.app",
+   "video": "",
+   "polar": "",
+   "ghi": "19/12 dòng component hồ sơ nghề nghiệp sau đơn đầu Experience Timeline (Trang duyệt hướng 19/12). Tên tạm, chưa kiểm trùng tên (luật 47). | 23/12 dựng xong, tự chấm 91; kiem_ten chưa thấy trùng; component_url @SM3fpjgWs2ZaVtjUJUj1; chờ Trang duyệt, chưa có…"
   }
  ]
 }
