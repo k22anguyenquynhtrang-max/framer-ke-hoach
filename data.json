@@ -1,5 +1,5 @@
 {
- "cap_nhat": "2026-12-22T13:37",
+ "cap_nhat": "2026-12-23T08:41",
  "mon": [
   {
    "id": "studio",
@@ -2047,6 +2047,22 @@
    "xem": "https://alive-cake-580146.framer.app",
    "video": "",
    "polar": "",
+   "ghi": ""
+  },
+  {
+   "id": "open-to-work-cmp",
+   "ten": "Open-to-Work Card",
+   "ten_goc": "Open-to-Work Card",
+   "loai": "Component",
+   "nganh": "Resume / Portfolio",
+   "byline": "",
+   "gia": 9,
+   "nhom": "sap-dang",
+   "ngay_nop": "2026-12-27",
+   "cho": "",
+   "xem": "https://most-bookings-486638.framer.app",
+   "video": "",
+   "polar": "https://buy.polar.sh/polar_cl_Bulfr69eRWaITO53B708y2G1byoQ7WvbincEz3f36AI",
    "ghi": ""
   }
  ]
