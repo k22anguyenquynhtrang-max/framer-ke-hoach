@@ -1,5 +1,5 @@
 {
- "cap_nhat": "2026-12-23T09:25",
+ "cap_nhat": "2026-12-23T14:51",
  "mon": [
   {
    "id": "studio",
@@ -2041,9 +2041,9 @@
    "nganh": "Resume / Portfolio",
    "byline": "",
    "gia": 0,
-   "nhom": "sap-dang",
+   "nhom": "dang-ban",
    "ngay_nop": "2026-12-23",
-   "cho": "",
+   "cho": "https://www.framer.com/marketplace/components/credentials/",
    "xem": "https://alive-cake-580146.framer.app",
    "video": "",
    "polar": "",
