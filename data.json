@@ -1,5 +1,5 @@
 {
- "cap_nhat": "2026-12-23T08:41",
+ "cap_nhat": "2026-12-23T08:42",
  "mon": [
   {
    "id": "studio",
@@ -2025,9 +2025,9 @@
    "nganh": "Resume / Portfolio",
    "byline": "",
    "gia": 5,
-   "nhom": "sap-dang",
+   "nhom": "dang-ban",
    "ngay_nop": "2026-12-22",
-   "cho": "",
+   "cho": "https://www.framer.com/marketplace/components/skill-years/",
    "xem": "https://coral-velociraptor-990937.framer.app",
    "video": "",
    "polar": "https://buy.polar.sh/polar_cl_EzlWu8hIpWzzKXWgioiX2lXNumrTcFJQm50Yb3URJtS",
