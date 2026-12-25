@@ -1,5 +1,5 @@
 {
- "cap_nhat": "2026-12-25T16:42",
+ "cap_nhat": "2026-12-25T17:08",
  "mon": [
   {
    "id": "studio",
@@ -857,9 +857,9 @@
    "nganh": "Form",
    "byline": "Price quote form with reopen link",
    "gia": 10,
-   "nhom": "sap-dang",
+   "nhom": "dang-ban",
    "ngay_nop": "2026-12-25",
-   "cho": "",
+   "cho": "https://www.framer.com/marketplace/components/quote-slip/",
    "xem": "https://sweet-snow-727195.framer.app",
    "video": "https://youtu.be/DWIcvD7Qksc",
    "polar": "https://buy.polar.sh/polar_cl_iexwEUuZNE01tdmboPGNxJEonK6XnyANGZeiX2cm4Z5",
