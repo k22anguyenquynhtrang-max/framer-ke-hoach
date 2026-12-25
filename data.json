@@ -1,5 +1,5 @@
 {
- "cap_nhat": "2026-12-25T16:26",
+ "cap_nhat": "2026-12-25T16:42",
  "mon": [
   {
    "id": "studio",
@@ -825,9 +825,9 @@
    "nganh": "Effect",
    "byline": "Logo strip with Pause and captions",
    "gia": 10,
-   "nhom": "sap-dang",
+   "nhom": "dang-ban",
    "ngay_nop": "2026-12-24",
-   "cho": "",
+   "cho": "https://www.framer.com/marketplace/components/two-row-logo-marquee/",
    "xem": "https://bright-ideas-457100.framer.app",
    "video": "",
    "polar": "https://buy.polar.sh/polar_cl_H1sSfjbe2CU4FvdzZDcRHFHdcM0urz1c2kFx10XDb6w",
