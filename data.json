@@ -1,5 +1,5 @@
 {
- "cap_nhat": "2026-12-26T15:22",
+ "cap_nhat": "2026-12-26T15:25",
  "mon": [
   {
    "id": "studio",
@@ -2103,7 +2103,7 @@
    "ten_goc": "Allergy Menu",
    "loai": "Component",
    "nganh": "Sections",
-   "byline": "Menu that shows what guests can eat",
+   "byline": "Menu filtered by guest allergies",
    "gia": 14,
    "nhom": "sap-dang",
    "ngay_nop": "2027-01-01",
