@@ -1,5 +1,5 @@
 {
- "cap_nhat": "2026-12-26T14:53",
+ "cap_nhat": "2026-12-26T15:22",
  "mon": [
   {
    "id": "studio",
@@ -2103,12 +2103,12 @@
    "ten_goc": "Allergy Menu",
    "loai": "Component",
    "nganh": "Sections",
-   "byline": "",
+   "byline": "Menu that shows what guests can eat",
    "gia": 14,
    "nhom": "sap-dang",
    "ngay_nop": "2027-01-01",
-   "cho": "đang làm",
-   "xem": "",
+   "cho": "",
+   "xem": "https://mindful-adapts-870081.framer.app",
    "video": "",
    "polar": "",
    "ghi": ""
