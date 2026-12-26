@@ -1,5 +1,5 @@
 {
- "cap_nhat": "2026-12-26T14:49",
+ "cap_nhat": "2026-12-26T14:51",
  "mon": [
   {
    "id": "studio",
@@ -1337,13 +1337,13 @@
    "nganh": "CMS",
    "byline": "",
    "gia": 15,
-   "nhom": "ke-hoach",
-   "ngay_nop": "2026-12-31",
+   "nhom": "bo",
+   "ngay_nop": "",
    "cho": "",
    "xem": "",
    "video": "",
    "polar": "",
-   "ghi": "Cho: blog, danh mục. Vì sao: chợ chỉ có 1 món 19$. Khác: thành bộ với CMS Filter Bar. Dễ sửa: chọn collection, số mục mỗi lần. (Nguồn: R3)"
+   "ghi": "Cho: blog, danh mục. Vì sao: chợ chỉ có 1 món 19$. Khác: thành bộ với CMS Filter Bar. Dễ sửa: chọn collection, số mục mỗi lần. (Nguồn: R3) Bỏ ngày 26/12/2026: chợ đã có món giống."
   },
   {
    "id": "action-bar-cmp",
