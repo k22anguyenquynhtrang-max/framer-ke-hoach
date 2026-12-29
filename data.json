@@ -1,5 +1,5 @@
 {
- "cap_nhat": "2026-12-29T15:27",
+ "cap_nhat": "2026-12-29T15:29",
  "mon": [
   {
    "id": "studio",
@@ -2119,12 +2119,12 @@
    "ten_goc": "Gift Registry",
    "loai": "Component",
    "nganh": "Forms",
-   "byline": "",
+   "byline": "Gift list that wraps what you pick",
    "gia": 15,
    "nhom": "sap-dang",
    "ngay_nop": "2027-01-03",
    "cho": "đang làm",
-   "xem": "",
+   "xem": "https://common-otter-935250.framer.app",
    "video": "",
    "polar": "https://buy.polar.sh/polar_cl_ZVfaWeCmb9gdnCqXIM1BAr54y8HEnEacRiYEj4bcYcu",
    "ghi": ""
