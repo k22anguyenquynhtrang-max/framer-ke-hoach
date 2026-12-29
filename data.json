@@ -1,5 +1,5 @@
 {
- "cap_nhat": "2026-12-29T08:11",
+ "cap_nhat": "2026-12-29T08:25",
  "mon": [
   {
    "id": "studio",
@@ -775,7 +775,7 @@
    "ten_goc": "Solo Consultant",
    "loai": "Template",
    "nganh": "Consulting",
-   "byline": "Consultant site with call booking",
+   "byline": "Consultant site with a fit check",
    "gia": 69,
    "nhom": "sap-dang",
    "ngay_nop": "2027-01-05",
