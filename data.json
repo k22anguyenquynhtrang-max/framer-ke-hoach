@@ -1,5 +1,5 @@
 {
- "cap_nhat": "2026-12-29T15:47",
+ "cap_nhat": "2026-12-30T08:36",
  "mon": [
   {
    "id": "studio",
@@ -2073,9 +2073,9 @@
    "nganh": "Resume / Portfolio",
    "byline": "",
    "gia": 12,
-   "nhom": "sap-dang",
+   "nhom": "dang-ban",
    "ngay_nop": "2026-12-30",
-   "cho": "",
+   "cho": "https://www.framer.com/marketplace/components/career-span-bar/",
    "xem": "https://azure-tests-563036.framer.app",
    "video": "https://youtu.be/30AXdm5DJ0Y",
    "polar": "https://buy.polar.sh/polar_cl_qXbUj2FNwloYZlWxCkwQKCxAuBb2FOTkZSijz3FA31h",
