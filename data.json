@@ -1,5 +1,5 @@
 {
- "cap_nhat": "2026-12-30T15:30",
+ "cap_nhat": "2026-12-30T15:56",
  "mon": [
   {
    "id": "studio",
@@ -2139,8 +2139,8 @@
    "gia": 14,
    "nhom": "sap-dang",
    "ngay_nop": "2027-01-04",
-   "cho": "đang làm",
-   "xem": "",
+   "cho": "chờ duyệt thiết kế",
+   "xem": "https://numerous-elements-632196.framer.app/",
    "video": "",
    "polar": "",
    "ghi": ""
