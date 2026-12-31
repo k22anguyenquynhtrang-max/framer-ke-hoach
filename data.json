@@ -1,5 +1,5 @@
 {
- "cap_nhat": "2026-12-31T08:43",
+ "cap_nhat": "2026-12-31T08:48",
  "mon": [
   {
    "id": "studio",
@@ -2135,11 +2135,11 @@
    "ten_goc": "Family Tree",
    "loai": "Component",
    "nganh": "Interactive",
-   "byline": "",
-   "gia": 14,
+   "byline": "Photo family tree with stories",
+   "gia": 10,
    "nhom": "sap-dang",
    "ngay_nop": "2027-01-04",
-   "cho": "chờ duyệt thiết kế",
+   "cho": "",
    "xem": "https://numerous-elements-632196.framer.app/",
    "video": "",
    "polar": "",
