@@ -1,5 +1,5 @@
 {
- "cap_nhat": "2026-12-30T15:56",
+ "cap_nhat": "2026-12-31T08:43",
  "mon": [
   {
    "id": "studio",
@@ -1737,9 +1737,9 @@
    "nganh": "Forms",
    "byline": "Conditional form with a live brief",
    "gia": 19,
-   "nhom": "sap-dang",
+   "nhom": "dang-ban",
    "ngay_nop": "2026-12-31",
-   "cho": "",
+   "cho": "https://www.framer.com/marketplace/components/picture-intake-form/",
    "xem": "https://key-cabbage-754735.framer.app",
    "video": "https://youtu.be/WmlpPmI_57k",
    "polar": "https://buy.polar.sh/polar_cl_AsZmvNxc9US3gc1aMF79FLlYvZZOyz0FweSmG4KeXPw",
